@@ -1,0 +1,106 @@
+## Base URL
+The base URL of the backend is located at https://bubununa.cz/wp/api
+
+## Users controller
+
+### PUT `/user`
+Creates a new user and returns its id.
+
+Example body:
+```
+{
+  "nick": "example nick"
+}
+```
+Example response:
+```
+1
+```
+
+### GET `/user-exists`
+Checks if the user of the currently authenticated user exists.
+
+Example response:
+```
+true
+```
+
+### GET `/user/{id}/parties`
+
+Returns user parties.
+
+Example response:
+```
+{    
+  "id": 2,
+  "name": "Skupina",
+  "members": [
+    {
+      "id": 1,
+      "nick": "User 2"
+    }
+  ]
+}
+```
+
+## Party controller
+
+### GET `/party/{id}`
+Finds a party by id.
+
+Example response:
+```
+{
+  "id":2,
+  "name":"Skupina",
+  "members": [
+    {
+      "id":1,
+      "nick":"User 2"
+    }
+  ]
+}
+```
+
+### PUT `/party`
+Creates party and returns its id.
+
+Example body:
+```
+{
+  "name": "Best party"
+}
+```
+Example response:
+```
+2
+```
+
+### POST `/party/{id}/join`
+Join the authenticated user to the specified party.
+
+## Event controller
+
+### PUT `/event`
+Creates a new event and returns its id.
+
+Example body:
+```
+{
+  "name": "Example name",
+  "description": "example description",
+  "partyId": "2",
+  "capacity": "5", // can be null if unlimited
+  "dateTime": "2020-03-30T16:54:07.043749"
+}
+```
+Example response:
+```
+4
+```
+
+### POST `/event/{id}/join`
+Joins the authenticated user to the specified event. The user has to be a member of the party that has created this event.
+
+### GET `/future-events`
+Get a list of all events that are happening in the future and belong to some of the authenticated user's party.
