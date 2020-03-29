@@ -1,5 +1,15 @@
-## Base URL
+## Basics
 The base URL of the backend is located at https://bubununa.cz/wp/api
+
+### Authentication
+All requests have to contain an `Authorization` header with an access token.
+They also have to contain a `WP-UserExtSource` header, which indicates the OAuth source. For now, supported are `facebook` and `google`.
+
+Example headers:
+```
+Authorization: Bearer {token}
+WP-ExtSource: facebook
+```
 
 ## Users controller
 
