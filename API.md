@@ -91,6 +91,34 @@ Join the authenticated user to the specified party.
 
 ## Event controller
 
+### GET `/event/{id}`
+Finds event by its id.
+
+Example response:
+```
+  {
+    "id": 9,
+    "name": "event usera 1",
+    "description": "popis",
+    "capacity": null,
+    "dateTime": "2020-03-31T16:54:07.043749",
+    "owner": {
+      "id": 6,
+      "nick": "era 1"
+    },
+    "party": {
+      "id": 7,
+      "name": "era 1"
+    },
+    "participants": [
+      {
+        "id": 6,
+        "nick": "era 1"
+      }
+    ]
+  }
+```
+
 ### PUT `/event`
 Creates a new event and returns its id.
 
@@ -114,3 +142,30 @@ Joins the authenticated user to the specified event. The user has to be a member
 
 ### GET `/future-events`
 Get a list of all events that are happening in the future and belong to some of the authenticated user's party.
+
+Example response:
+```
+[
+  {
+    "id": 9,
+    "name": "event usera 1",
+    "description": "popis",
+    "capacity": null,
+    "dateTime": "2020-03-31T16:54:07.043749",
+    "owner": {
+      "id": 6,
+      "nick": "era 1"
+    },
+    "party": {
+      "id": 7,
+      "name": "era 1"
+    },
+    "participants": [
+      {
+        "id": 6,
+        "nick": "era 1"
+      }
+    ]
+  }
+]
+```
