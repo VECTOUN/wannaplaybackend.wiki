@@ -13,6 +13,19 @@ WP-ExtSource: facebook
 
 ## Users controller
 
+### GET `/logged-user`
+Gets information about logged user.
+
+Example response:
+```
+{
+  "id": 1,
+  "nick": "era 1",
+  "externalId": "101292098197508",
+  "externalSource": "facebook"
+}
+```
+
 ### PUT `/user`
 Creates a new user and returns its id.
 
@@ -35,9 +48,28 @@ Example response:
 true
 ```
 
-### GET `/user/{id}/parties`
+### GET `/user/{id}/owned-parties`
 
-Returns user parties.
+Returns parties owned by the given user.
+
+Example response:
+```
+{    
+  "id": 2,
+  "name": "Skupina",
+  "members": [
+    {
+      "id": 1,
+      "nick": "User 2"
+    }
+  ]
+}
+```
+
+
+### GET `/user/{id}/member-parties`
+
+Returns parties where the given user is a member.
 
 Example response:
 ```
