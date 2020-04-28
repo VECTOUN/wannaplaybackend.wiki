@@ -85,6 +85,24 @@ Example response:
 }
 ```
 
+### GET `/user/{id}/parties`
+
+Returns all member parties.
+
+Example response:
+```
+{    
+  "id": 2,
+  "name": "Skupina",
+  "members": [
+    {
+      "id": 1,
+      "nick": "User 2"
+    }
+  ]
+}
+```
+
 ## Party controller
 
 ### GET `/party/{id}`
