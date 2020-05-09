@@ -151,7 +151,7 @@ Example response:
     "name": "event usera 1",
     "description": "popis",
     "capacity": null,
-    "dateTime": "2020-03-31T16:54:07.043749",
+    "dateTime": "2020-03-31T16:54:07+0100",
     "owner": {
       "id": 6,
       "nick": "era 1"
@@ -179,7 +179,7 @@ Example body:
   "description": "example description",
   "partyId": "2",
   "capacity": "5", // can be null if unlimited
-  "dateTime": "2020-03-30T16:54:07.043749"
+  "dateTime": "2020-03-30T16:54:03+0100"
 }
 ```
 Example response:
@@ -201,7 +201,7 @@ Example response:
     "name": "event usera 1",
     "description": "popis",
     "capacity": null,
-    "dateTime": "2020-03-31T16:54:07.043749",
+    "dateTime": "2020-03-31T16:54:30+0100",
     "owner": {
       "id": 6,
       "nick": "era 1"
