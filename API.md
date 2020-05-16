@@ -103,6 +103,10 @@ Example response:
 }
 ```
 
+### GET `/user/{id}/events`
+Get a list of all events that are happening in the future and the given user is participating in them.
+
+
 ## Party controller
 
 ### GET `/party/{id}`
