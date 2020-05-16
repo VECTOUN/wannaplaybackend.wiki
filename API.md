@@ -139,6 +139,9 @@ Example response:
 ### POST `/party/{id}/join`
 Join the authenticated user to the specified party.
 
+### POST `/party/{id}/leave`
+Leaves the authenticated user from the specified party.
+
 ## Event controller
 
 ### GET `/event/{id}`
@@ -189,6 +192,9 @@ Example response:
 
 ### POST `/event/{id}/join`
 Joins the authenticated user to the specified event. The user has to be a member of the party that has created this event.
+
+### POST `/event/{id}/leave`
+Leaves the authenticated user from the specified event.
 
 ### GET `/future-events`
 Get a list of all events that are happening in the future and belong to some of the authenticated user's party.
