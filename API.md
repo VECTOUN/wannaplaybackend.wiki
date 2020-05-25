@@ -54,16 +54,20 @@ Returns parties owned by the given user.
 
 Example response:
 ```
-{    
-  "id": 2,
-  "name": "Skupina",
-  "members": [
-    {
-      "id": 1,
-      "nick": "User 2"
+[{
+    "id": 2,
+    "name": "skupinka",
+    "members": [
+        {
+            "id": 1,
+            "nick": "era 1"
+        }
+    ],
+    "owner": {
+        "id": 1,
+        "nick": "era 1"
     }
-  ]
-}
+}]
 ```
 
 
@@ -73,16 +77,20 @@ Returns parties where the given user is a member.
 
 Example response:
 ```
-{    
-  "id": 2,
-  "name": "Skupina",
-  "members": [
-    {
-      "id": 1,
-      "nick": "User 2"
+[{
+    "id": 2,
+    "name": "skupinka",
+    "members": [
+        {
+            "id": 1,
+            "nick": "era 1"
+        }
+    ],
+    "owner": {
+        "id": 1,
+        "nick": "era 1"
     }
-  ]
-}
+}]
 ```
 
 ### GET `/user/{id}/parties`
@@ -91,16 +99,20 @@ Returns all member parties.
 
 Example response:
 ```
-{    
-  "id": 2,
-  "name": "Skupina",
-  "members": [
-    {
-      "id": 1,
-      "nick": "User 2"
+[{
+    "id": 2,
+    "name": "skupinka",
+    "members": [
+        {
+            "id": 1,
+            "nick": "era 1"
+        }
+    ],
+    "owner": {
+        "id": 1,
+        "nick": "era 1"
     }
-  ]
-}
+}]
 ```
 
 ### GET `/user/{id}/events`
@@ -115,14 +127,18 @@ Finds a party by id.
 Example response:
 ```
 {
-  "id":2,
-  "name":"Skupina",
-  "members": [
-    {
-      "id":1,
-      "nick":"User 2"
+    "id": 2,
+    "name": "skupinka",
+    "members": [
+        {
+            "id": 1,
+            "nick": "era 1"
+        }
+    ],
+    "owner": {
+        "id": 1,
+        "nick": "era 1"
     }
-  ]
 }
 ```
 
